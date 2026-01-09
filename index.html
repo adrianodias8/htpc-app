@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTPC Launcher</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="app-grid" class="grid-container">
+        <!-- Tiles will be injected here via JS -->
+    </div>
+
+    <!-- Instructions / Hints -->
+    <div class="hints">
+        <span>Arrow Keys: Navigate</span>
+        <span>Enter: Launch</span>
+        <span>Delete: Remove</span>
+        <span>Esc: Quit</span>
+        <span>M: Minimize</span>
+    </div>
+
+    <div id="add-app-modal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Select App</h2>
+            <!-- <input type="text" id="app-name-input" placeholder="App Name (e.g. Safari)"> -->
+            <div id="app-list-container" style="max-height: 300px; overflow-y: auto; text-align: left; margin: 20px 0;">
+                <!-- App list injected here -->
+            </div>
+            <div class="modal-actions">
+                <button id="cancel-add">Cancel</button>
+                <!-- <button id="confirm-add">Add</button> -->
+            </div>
+        </div>
+    </div>
+    <script src="renderer.js"></script>
+</body>
+
+</html>

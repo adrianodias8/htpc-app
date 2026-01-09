@@ -1,0 +1,27 @@
+{
+    "name": "htpc-launcher",
+    "version": "1.0.0",
+    "description": "MacOS-only Electron HTPC Launcher",
+    "main": "main.js",
+    "scripts": {
+        "start": "electron .",
+        "build": "electron-builder --mac"
+    },
+    "build": {
+        "appId": "com.htpc.launcher",
+        "mac": {
+            "category": "public.app-category.entertainment",
+            "target": "zip"
+        },
+        "directories": {
+            "output": "dist"
+        }
+    },
+    "keywords": [],
+    "author": "",
+    "license": "ISC",
+    "devDependencies": {
+        "electron": "33.0.0",
+        "electron-builder": "^26.4.0"
+    }
+}
